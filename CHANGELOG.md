@@ -1,5 +1,11 @@
 # @youropinion/embed
 
+## 0.2.2
+
+### Patch Changes
+
+- [#42](https://github.com/youropinion-is/embed-sdk/pull/42) [`d88ce8f`](https://github.com/youropinion-is/embed-sdk/commit/d88ce8f0e7e769c27e4b3c223d496a1c6d6100e5) Thanks [@aarne](https://github.com/aarne)! - The dialog's close button is no longer hidden behind the address bar in mobile browsers. Full-screen dialogs and the mobile popover now size to the visible part of the screen.
+
 ## 0.2.1
 
 ### Patch Changes
