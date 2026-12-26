@@ -46,6 +46,8 @@ const DIALOG_CSS = `
     transition: transform 0.25s ease;
     max-width: 100vw;
     max-height: 100vh;
+    /* 100vh runs behind mobile browser bars and pushes the close button off screen. */
+    max-height: 100dvh;
 }
 .${CSS_PREFIX}-dialog-overlay--open .${CSS_PREFIX}-dialog {
     transform: scale(1) translateY(0);
@@ -101,12 +103,14 @@ const DIALOG_CSS = `
 .${CSS_PREFIX}-dialog--fullscreen {
     width: 100vw !important;
     height: 100vh !important;
+    height: 100dvh !important;
     border-radius: 0;
 }
 @media (max-width: 768px) {
     .${CSS_PREFIX}-dialog {
         width: 100vw !important;
         height: 100vh !important;
+        height: 100dvh !important;
         border-radius: 0;
     }
 }

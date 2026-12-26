@@ -92,6 +92,7 @@ const POPOVER_CSS = `
         left: 0;
         width: 100vw !important;
         height: 85vh !important;
+        height: 85dvh !important;
         border-radius: 12px 12px 0 0;
         transform-origin: bottom center;
     }
