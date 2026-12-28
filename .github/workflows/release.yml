@@ -33,7 +33,7 @@ jobs:
 
       - name: Create and publish versions
         # v2 has no major tag. Its inputs are v1's renamed, and it reads the token only from github-token.
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish-script: pnpm ci:publish
           create-github-releases: true
